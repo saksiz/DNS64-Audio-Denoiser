@@ -1,0 +1,29 @@
+# Virtual Environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model Cache
+hf_cache/
+
+
+# Generated Audio Files
+clean_audio.wav
+clean_pro_audio.wav
+new_audio.wav
+studio_clean.wav
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
